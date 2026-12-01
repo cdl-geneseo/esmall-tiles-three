@@ -1,2 +1,2 @@
 # esmall-tiles-three
-Map tiles for Elizabeth Small Book Three
+Map tiles for Elisabeth Small Book Three
